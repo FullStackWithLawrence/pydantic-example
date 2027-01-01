@@ -18,5 +18,5 @@ tox==4.67.17
 codespell==2.4.3
 
 # package dependencies
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pydantic==2.14.4
